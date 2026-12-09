@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poiemaworks Studio — Websites, Shoots, Reels & Design | Bangalore</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 46'%3E%3Crect width='44' height='46' rx='10' fill='%230B132B'/%3E%3Cpolygon points='10,19 14,15 14,23' fill='%232DD4BF'/%3E%3Cpath d='M14 15 L24 5 L38 19 L24 33 L19 28 L19 40 L14 35 L14 23 L10 19 Z' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M24 12.5 Q24 19 30.5 19 Q24 19 24 25.5 Q24 19 17.5 19 Q24 19 24 12.5 Z' fill='none' stroke='%232DD4BF' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo" aria-label="Poiemaworks Studio Home">
+          <svg class="logo-svg" width="32" height="34" viewBox="0 0 44 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="10,19 14,15 14,23" fill="var(--accent)"/>
+            <path d="M14 15 L24 5 L38 19 L24 33 L19 28 L19 40 L14 35 L14 23 L10 19 Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M24 12.5 Q24 19 30.5 19 Q24 19 24 25.5 Q24 19 17.5 19 Q24 19 24 12.5 Z" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo-text">
+            <span class="logo-main">Poiemaworks</span>
+            <span class="logo-sub">STUDIO</span>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+          <a href="about.html">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Switch Light/Dark Mode">☾</button>
+          <a href="#contact" class="btn btn-primary desktop-cta" style="padding: 9px 18px; font-size: 0.78rem;">GET STARTED</a>
+          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+        </div>
+      </nav>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            Bangalore, India • Web & Media Studio
+          </div>
+          <h1>Websites, shoots & design that <span>grow your business.</span></h1>
+          <p>
+            No agency fluff. We visit your location in Bangalore, shoot authentic photos & videos, edit high-retention reels or graphics, and launch a fast website on your domain in days.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">Explore Work</a>
+            <a href="https://wa.me/919482145731?text=Hi%20Poiemaworks.studio%2C%20we%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Us</a>
+          </div>
+        </div>
+
+        <div class="hero-bento reveal" style="--delay: 0.12s;">
+          <div class="bento-tile tall">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="On-site photography & videography" loading="eager" />
+            <span class="bento-caption mono">On-Site Shoot</span>
+          </div>
+          <div class="bento-tile">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Custom website development" loading="eager" />
+            <span class="bento-caption mono">Websites</span>
+          </div>
+          <div class="bento-tile">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="Reels editing & graphic design" loading="eager" />
+            <span class="bento-caption mono">Reels & Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section" aria-label="What we do">
+      <div class="marquee-wrap">
+        <div class="marquee-group mono">
+          <span>Custom Websites</span><span class="marquee-sep">✦</span>
+          <span>On-Site Photos & Videos</span><span class="marquee-sep">✦</span>
+          <span>Instagram Reels</span><span class="marquee-sep">✦</span>
+          <span>Video Editing</span><span class="marquee-sep">✦</span>
+          <span>Graphic Design</span><span class="marquee-sep">✦</span>
+          <span>Bangalore, India</span><span class="marquee-sep">✦</span>
+        </div>
+        <div class="marquee-group mono" aria-hidden="true">
+          <span>Custom Websites</span><span class="marquee-sep">✦</span>
+          <span>On-Site Photos & Videos</span><span class="marquee-sep">✦</span>
+          <span>Instagram Reels</span><span class="marquee-sep">✦</span>
+          <span>Video Editing</span><span class="marquee-sep">✦</span>
+          <span>Graphic Design</span><span class="marquee-sep">✦</span>
+          <span>Bangalore, India</span><span class="marquee-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="split-header reveal">
+          <div>
+            <span class="kicker">Services</span>
+            <h2 class="section-title">What We Build & Shoot.</h2>
+          </div>
+          <p class="section-sub" style="margin-bottom: 0;">
+            Two focused pillars—book a complete launch or pick only what your business needs.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-pillar reveal" style="--delay: 0.05s;">
+            <div>
+              <div class="pillar-head">
+                <span class="pillar-num mono">01</span>
+                <h3>Websites</h3>
+              </div>
+              <p>Fast, mobile-ready websites built for shops, cafes, clinics, and brands—deployed live on your own domain.</p>
+              <ul class="service-list">
+                <li>Business websites, menus & digital catalogues</li>
+                <li>One-tap WhatsApp, Google Maps & enquiry forms</li>
+                <li>Domain setup, SSL & fast global hosting included</li>
+              </ul>
+            </div>
+            <div class="pill-row">
+              <span class="pill">Custom UI</span>
+              <span class="pill">Mobile-First</span>
+              <span class="pill">Live Hosting</span>
+            </div>
+          </div>
+
+          <div class="service-pillar reveal" style="--delay: 0.15s;">
+            <div>
+              <div class="pillar-head">
+                <span class="pillar-num mono">02</span>
+                <h3>Shoots, Reels & Design</h3>
+              </div>
+              <p>We come to your place in Bangalore to capture real visuals—no stock photos needed—and craft clean graphics to match.</p>
+              <ul class="service-list">
+                <li>On-site photography & vertical 9:16 videography</li>
+                <li>Reels & promo video editing with color & captions</li>
+                <li>Print menus, posters, logos & social creatives</li>
+              </ul>
+            </div>
+            <div class="pill-row">
+              <span class="pill">On-Site Shoot</span>
+              <span class="pill">Video Editing</span>
+              <span class="pill">Graphic Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="work">
+      <div class="container">
+        <div class="split-header reveal" style="margin-bottom: 28px;">
+          <div>
+            <span class="kicker">Selected Works</span>
+            <h2 class="section-title">Our Portfolio.</h2>
+          </div>
+          <p class="section-sub" style="margin-bottom: 0;">
+            Switch between Websites and Reels & Design, then scroll left to right.
+          </p>
+        </div>
+
+        <div class="works-controls reveal">
+          <div class="tab-switch" role="tablist">
+            <button class="tab-btn active" data-tab="websites">Websites</button>
+            <button class="tab-btn" data-tab="media">Reels, Editing & Design</button>
+          </div>
+          <div class="scroll-controls">
+            <button class="icon-btn" id="workLeftBtn" aria-label="Scroll left">←</button>
+            <button class="icon-btn" id="workRightBtn" aria-label="Scroll right">→</button>
+          </div>
+        </div>
+
+        <div class="scroll-track reveal" id="workTrack"></div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="reviews-section">
+      <div class="container">
+        <div class="split-header reveal">
+          <div>
+            <span class="kicker">Testimonials</span>
+            <h2 class="section-title">Client Reviews.</h2>
+          </div>
+          <button class="btn btn-outline" id="openReviewModalBtn">+ Leave a Review</button>
+        </div>
+        <div class="cards-3" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <span class="kicker">Questions</span>
+          <h2 class="section-title" style="margin-bottom: 12px;">Frequently Asked.</h2>
+          <p class="section-sub" style="margin-bottom: 24px;">
+            Everything you might want to know before starting a project with us.
+          </p>
+          <a href="#contact" class="btn btn-outline">Still have a question? →</a>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="kicker">Contact</span>
+            <h2 class="section-title" style="margin-bottom: 12px;">Let’s Talk.</h2>
+            <p class="section-sub" style="margin-bottom: 24px;">
+              Tell us about your business. We’ll schedule a quick call or visit in Bangalore and share a clear quote in ₹.
+            </p>
+
+            <a href="https://wa.me/919482145731?text=Hi%20Poiemaworks.studio%2C%20we%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp" style="width: 100%;">
+              WhatsApp Us (+91 94821 45731)
+            </a>
+
+            <div class="contact-methods">
+              <div class="copy-box">
+                <span class="mono" id="phoneText">+91 94821 45731</span>
+                <button class="btn btn-outline" id="copyPhoneBtn" style="padding: 5px 12px; font-size: 0.76rem;">Copy</button>
+              </div>
+              <div class="copy-box">
+                <a href="mailto:poiemaworks.studio@gmail.com" class="mono" id="emailText" style="color: inherit; text-decoration: none;">poiemaworks.studio@gmail.com</a>
+                <button class="btn btn-outline" id="copyEmailBtn" style="padding: 5px 12px; font-size: 0.76rem;">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form reveal" style="--delay: 0.1s;">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Rohan Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="contactInfo">Your Email or Phone Number</label>
+              <input type="text" id="contactInfo" name="contact_info" placeholder="rohan@gmail.com or +91 98XXX XXXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="serviceType">What do you need?</label>
+              <select id="serviceType" name="service_type">
+                <option value="Full Package (Website + Shoot + Reels)">Full Package (Website + Shoot + Reels)</option>
+                <option value="Custom Business Website">Custom Business Website</option>
+                <option value="Videography & Reels">Videography & Reels</option>
+                <option value="Video Editing">Video Editing</option>
+                <option value="Graphic Design">Graphic Design</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell us about your business</label>
+              <textarea id="message" name="message" placeholder="We run a cafe in Indiranagar and need a website along with reels..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Send Message →</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span class="mono">© <span id="year"></span> Poiemaworks.studio — Bangalore, India.</span>
+      <div style="display: flex; gap: 20px;">
+        <a href="about.html" style="color: inherit; text-decoration: none;">About</a>
+        <a href="https://wa.me/919482145731" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">WhatsApp (+91 94821 45731)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PORTFOLIO PREVIEW MODAL -->
+  <div class="modal-backdrop" id="previewModal">
+    <div class="modal">
+      <button class="modal-close" id="closePreviewModal" aria-label="Close modal">✕</button>
+      <img class="modal-img" id="modalImg" src="" alt="Sample preview" />
+      <div class="modal-content">
+        <span class="mono" id="modalCategory" style="font-size: 0.78rem; color: var(--accent);"></span>
+        <h3 id="modalTitle" style="font-size: 1.4rem; margin: 6px 0 10px;"></h3>
+        <p id="modalDesc" style="color: var(--text-muted); margin-bottom: 16px; font-size: 0.94rem;"></p>
+        <div style="padding: 12px 14px; border-radius: 10px; background: var(--bg); border: 1px solid var(--border); margin-bottom: 20px;">
+          <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 4px;">Deliverables</div>
+          <div class="mono" id="modalFeatures" style="font-size: 0.82rem;"></div>
+        </div>
+        <div style="display: flex; gap: 10px; justify-content: flex-end;">
+          <button class="btn btn-outline" id="previewCloseBtn">Close</button>
+          <a href="#contact" class="btn btn-primary" id="previewQuoteBtn">Ask About This</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEAVE A REVIEW MODAL -->
+  <div class="modal-backdrop" id="reviewModal">
+    <div class="modal">
+      <button class="modal-close" id="closeReviewModal" aria-label="Close review modal" style="background: var(--surface-alt); color: var(--text); border-color: var(--border);">✕</button>
+      <div class="modal-content">
+        <span class="mono" style="font-size: 0.78rem; color: var(--accent);">CLIENT FEEDBACK</span>
+        <h3 style="font-size: 1.35rem; margin: 6px 0 16px;">Leave a Review</h3>
+        <form id="reviewForm" style="display: grid; gap: 14px;">
+          <div class="form-group">
+            <label>Rating</label>
+            <div class="star-picker" id="starPicker">
+              <span data-val="1" class="active">★</span>
+              <span data-val="2" class="active">★</span>
+              <span data-val="3" class="active">★</span>
+              <span data-val="4" class="active">★</span>
+              <span data-val="5" class="active">★</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="revName">Your Name</label>
+            <input type="text" id="revName" placeholder="Priya Nair" required />
+          </div>
+          <div class="form-group">
+            <label for="revBiz">Your Business / Role</label>
+            <input type="text" id="revBiz" placeholder="Owner, Bloom Cafe Bangalore" required />
+          </div>
+          <div class="form-group">
+            <label for="revText">Your Review</label>
+            <textarea id="revText" placeholder="How was working with Poiemaworks.studio?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Review</button>
+          <div class="form-status" id="reviewStatus"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
